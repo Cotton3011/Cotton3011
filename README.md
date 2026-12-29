@@ -23,16 +23,7 @@ Unityでのゲーム開発経験を基盤に、現在はASP.NET Coreによるバ
 - Development Automation Tools
 
 ## 🌐 Websites & Services
-
-### [Watagee](https://watagee.com/)
-個人開発・運用しているWebサービス群です。
-
-- **[Watagee News](https://news.watagee.com/)** — ニュース・話題を扱う情報サイト
-- **[Watagee Status](https://statuss.watagee.com/)** — Webサービスの稼働状況・障害情報の監視
-- **[Watagee Sale](https://sale.watagee.com/)** — ゲーム・商品のセール情報と価格履歴
-- **[Watagee Train](https://train.watagee.com/)** — 鉄道の経路検索・運行情報サービス
-
-Webサイトの開発だけでなく、API連携・データ管理・自動更新・SEO・運用改善にも取り組んでいます。
+API連携・データ管理・自動更新・SEO・運用改善に取り組んでいます。
 
 ## Projects
 - **FORGE TANK** — Unity / C# によるオンライン戦車TPS
